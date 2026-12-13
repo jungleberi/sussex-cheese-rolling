@@ -15,7 +15,7 @@ Six pages plus a 404:
 
 ```
 index.html               Home — the idea, status, plan, founder, CTA
-the-roll/index.html      Proposed format, rules, cheese, safety, FAQ
+the-roll/index.html      Proposed format, rules, cheese-wheel comparison, safety, FAQ
 the-society/index.html   Story, founder, committee, charter, membership
 visit/index.html         Devil’s Dyke, travel, access, respect the Downs
 register/index.html      Register interest, volunteer, committee

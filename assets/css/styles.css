@@ -39,6 +39,10 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+[id] {
+  scroll-margin-top: 6rem;
+}
+
 body {
   margin: 0;
   background: var(--chalk);
@@ -1737,6 +1741,235 @@ em {
   }
 }
 
+/* ------------------------------ Cheese table ------------------------------ */
+.table-hint {
+  display: none;
+  margin: 0 0 0.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.cheese-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  background: var(--chalk);
+  -webkit-overflow-scrolling: touch;
+}
+
+.cheese-table-wrap:focus-visible {
+  outline: 2px solid var(--cheese);
+  outline-offset: 3px;
+}
+
+.cheese-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+}
+
+.cheese-table caption {
+  padding: 1rem 1rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 0.56rem;
+  letter-spacing: 0.08em;
+  line-height: 1.55;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.cheese-table thead th {
+  padding: 0.7rem 1rem;
+  border-bottom: 1px solid var(--line-strong);
+  background: var(--paper);
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 0.54rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--muted);
+}
+
+.cheese-table tbody th,
+.cheese-table td {
+  padding: 0.95rem 1rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.cheese-table tbody tr:last-child th,
+.cheese-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.cheese-table tbody th {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  min-width: 13rem;
+  border-right: 1px solid var(--line);
+  background: var(--chalk);
+  font-weight: 600;
+}
+
+.cheese-table thead th:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  border-right: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.cheese-table tbody th strong {
+  display: block;
+  font-size: 0.95rem;
+}
+
+.cheese-table .row-note {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.71rem;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.cheese-table .cell-note {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.69rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.cheese-table .is-pick {
+  background: rgba(217, 106, 43, 0.055);
+}
+
+.cheese-table .is-pick th {
+  background: #f7ebdd;
+  box-shadow: inset 3px 0 0 var(--cheese);
+}
+
+.cheese-table td:nth-child(2),
+.cheese-table td:nth-child(3) {
+  white-space: nowrap;
+}
+
+.cheese-table td:last-child {
+  font-size: 0.82rem;
+}
+
+.rating {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.22rem 0.45rem;
+  border: 1px solid currentColor;
+  font-family: var(--font-mono);
+  font-size: 0.53rem;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.rating--fast {
+  color: var(--cheese-dark);
+}
+
+.rating--good {
+  color: var(--down);
+}
+
+.rating--slow {
+  color: var(--muted);
+}
+
+.rating--poor {
+  color: var(--cheese-dark);
+}
+
+.cheese-pick {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  padding-top: clamp(2rem, 4vw, 3rem);
+  border-top: 1px solid var(--line-strong);
+}
+
+.cheese-pick .prose h3 {
+  margin-top: 0;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+}
+
+.cheese-spec {
+  margin: 0;
+}
+
+.cheese-spec > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.65rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.cheese-spec > div:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.cheese-spec dt {
+  font-family: var(--font-mono);
+  font-size: 0.56rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.cheese-spec dd {
+  margin: 0;
+  text-align: right;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.physics-note {
+  display: grid;
+  grid-template-columns: minmax(0, 0.55fr) minmax(0, 1.45fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  padding: clamp(1.25rem, 2.5vw, 2rem);
+  border: 1px solid var(--line-strong);
+  background: var(--chalk);
+}
+
+.physics-note .mono {
+  margin-bottom: 0.8rem;
+  color: var(--cheese-dark);
+}
+
+.physics-formula {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  line-height: 1.1;
+  color: var(--flint);
+}
+
+.physics-note .prose p:last-child {
+  margin-bottom: 0;
+}
+
 /* --------------------------------- Reveal --------------------------------- */
 .reveal {
   opacity: 0;
@@ -1848,6 +2081,15 @@ em {
 
   .nav-toggle {
     display: inline-flex;
+  }
+
+  .table-hint {
+    display: block;
+  }
+
+  .cheese-pick,
+  .physics-note {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .plan-grid {
@@ -2024,6 +2266,10 @@ em {
 
   .footer-bottom {
     flex-direction: column;
+  }
+
+  .cheese-table tbody th {
+    min-width: 9rem;
   }
 
   .committee th,
