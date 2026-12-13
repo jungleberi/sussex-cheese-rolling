@@ -1751,6 +1751,15 @@ em {
 
 /* ------------------------------- Breakpoints ------------------------------ */
 @media (max-width: 1020px) {
+  .hero-credit {
+    position: static;
+    max-width: none;
+    margin-top: 1.5rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid rgba(242, 236, 223, 0.18);
+    text-align: left;
+  }
+
   .hero-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 3.5rem;
