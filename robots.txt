@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jungleberi.github.io/sussex-cheese-rolling/sitemap.xml

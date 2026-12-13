@@ -1,0 +1,16 @@
+{
+  "name": "Sussex Cheese Rolling Society",
+  "short_name": "SCRS",
+  "description": "A new society bringing a proper cheese roll to Devil’s Dyke in the South Downs.",
+  "start_url": "/sussex-cheese-rolling/",
+  "display": "standalone",
+  "background_color": "#f2ecdf",
+  "theme_color": "#1b1e19",
+  "icons": [
+    {
+      "src": "/sussex-cheese-rolling/assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

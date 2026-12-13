@@ -1,0 +1,37 @@
+name: Register interest
+description: Put your name down for the Sussex Cheese Rolling Society. This issue is public.
+title: "Register interest: "
+labels: ["interest"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest. This issue is **public**, so please do not include your email address, phone number or anything private. We will reply here to arrange contact if needed.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: What should we call you?
+    validations:
+      required: true
+  - type: dropdown
+    id: interest
+    attributes:
+      label: I am interested in
+      options:
+        - Taking part
+        - Watching
+        - Volunteering
+        - Joining the committee
+        - Sponsoring
+        - All of it
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Anything else?
+      description: Experience, access needs, offers of help, cheese opinions. Keep private details out.
+      placeholder: I live in Hove and would happily carry a barrier.
+    validations:
+      required: false
