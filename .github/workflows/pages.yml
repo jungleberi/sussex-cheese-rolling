@@ -27,7 +27,8 @@ jobs:
       - name: Stage the static site
         run: |
           mkdir -p _site
-          cp -r *.html assets .nojekyll robots.txt sitemap.xml site.webmanifest _site/
+          cp -r *.html assets the-roll the-society visit register sources \
+            .nojekyll robots.txt sitemap.xml site.webmanifest _site/
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
