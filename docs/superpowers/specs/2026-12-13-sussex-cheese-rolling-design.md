@@ -120,7 +120,10 @@ The original photograph is retained at `assets/img/graham-davis.jpg` and used as
 
 - New sibling repo at `../sussex-cheese-rolling`, not inside `research/`.
 - Public GitHub repo `jungleberi/sussex-cheese-rolling`.
-- GitHub Pages from `main`, root folder.
+- GitHub Pages deployed by GitHub Actions (`.github/workflows/pages.yml`),
+  staging the public files into `_site` and deploying atomically. The site
+  started on the legacy branch build and moved to Actions after intermittent
+  0-byte directory pages during deploys.
 - Expected URL: `https://jungleberi.github.io/sussex-cheese-rolling/`.
 - A short research note in `research/sussex-cheese-rolling/` points at the live site and records the sources.
 

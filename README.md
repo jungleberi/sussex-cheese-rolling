@@ -101,15 +101,24 @@ the JPEGs in `assets/img/` are the web assets.
 
 ## Deployment
 
-GitHub Pages serves the repository root from `main`.
+GitHub Pages is deployed by GitHub Actions from
+[`.github/workflows/pages.yml`](.github/workflows/pages.yml). On every push to
+`main`, the workflow stages the public files into `_site` and deploys them with
+`actions/deploy-pages`. The artifact deliberately excludes `docs/`, `scripts/`
+and `.github/`.
+
+The repository started on the legacy branch build. It was switched to Actions
+because the legacy build intermittently served 0-byte directory pages during
+deploys; the Actions artifact is uploaded and deployed atomically.
+
+For a fresh setup:
 
 ```powershell
-git init
-git add .
-git commit -m "feat: build founding site for Sussex Cheese Rolling Society"
-gh repo create jungleberi/sussex-cheese-rolling --public --source . --remote origin --push
-gh api repos/jungleberi/sussex-cheese-rolling/pages -f source[branch]=main -f source[path]=/
+gh api -X PUT repos/jungleberi/sussex-cheese-rolling/pages -f build_type=workflow
+git push origin main
 ```
+
+Or set **Settings → Pages → Source** to **GitHub Actions**.
 
 Then check:
 
